@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- favicons -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+  <title>Nyayasetu - Legal Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main-content" id="mainContent"></div>
+  <div class="chat-wrapper"></div>
+  <div class="chat-container">
+    <div class="header">
+      <div class="brand-row">
+        <div class="logo" style="font-size: 48px; display: flex; align-items: center; justify-content: center; width: 60px; height: 60px;">⚖️</div>
+        <div class="brand-text">
+          <h2><span id="brand-word">Nyayasetu</span></h2>
+          <p>Your friendly guide to Indian law</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flash-container">
+  <div class="flash-label">⚖️  Nyaya insights</div>
+
+  <div class="flash-marquee">
+    <div class="flash-track">
+      <span>Know your Fundamental Rights under the Constitution</span>
+      <span>FIR is mandatory for lost or stolen vehicles</span>
+      <span>Women safety laws explained in simple terms</span>
+      <span>RTI Act – citizens’ right to information</span>
+      <span>Motor Vehicles Act: duties after an accident</span>
+      <span>Cyber crime complaints – how to report</span>
+      <span>Consumer rights for defective products</span>
+      <span>Senior citizen legal protections</span>
+      <span>Labour laws every employee should know</span>
+
+      <span>Know your Fundamental Rights under the Constitution</span>
+      <span>FIR is mandatory for lost or stolen vehicles</span>
+      <span>Women safety laws explained in simple terms</span>
+      <span>RTI Act – citizens’ right to information</span>
+      <span>Motor Vehicles Act: duties after an accident</span>
+      <span>Cyber crime complaints – how to report</span>
+      <span>Consumer rights for defective products</span>
+      <span>Senior citizen legal protections</span>
+      <span>Labour laws every employee should know</span>
+</div>
+
+  </div>
+</div>
+
+    <div id="chat-box" class="chat-box"></div>
+    <div id="typing-indicator" class="typing-indicator" aria-hidden="true" style="display:none"> <span class="dot"></span><span class="dot"></span><span class="dot"></span> </div>
+
+    <div class="input-container">
+      <textarea id="user-input" placeholder="Type your question here..."></textarea>
+      <button id="send-btn" onclick="sendMessage()">Send</button>
+    </div>
+    <p class="nyaya-disclaimer">
+      ⚠️ Nyayasetu can make mistakes. Please verify important legal information.
+    </p>
+
+  </div>
+
+
+<!-- Sidebar toggle button -->
+<div class="menu-btn" onclick="toggleSidebar()">☰</div>
+
+
+<!-- Sidebar -->
+<div class="sidebar" id="sidebar">
+  <h2>Nyayasetu</h2>
+  <ul>
+    <li onclick="startNewChat()">➕ New Chat</li>
+    <li onclick="window.location.href='about.html'">ℹ️ About Nyayasetu</li>
+    <li onclick="window.location.href='acts.html'">📚 Laws Covered</li>
+    <li onclick="window.location.href='fundamental_rights.html'">🛡️ Fundamental Rights</li>
+    <li onclick="window.location.href='dos-donts.html'">  ✔ Do's and ✖ Don'ts</li>
+    <li onclick="window.location.href='emergency-help.html'"> 🚨 Emergency Help</li>
+  </ul>
+  
+  <div class="chat-section">
+    <div style="color:#bbb;font-size:13px;margin-bottom:8px;margin-top:20px;">Your chats</div>
+    <div id="chat-list"></div>
+  </div>
+
+  <div style="margin-top:12px;color:#bbb;font-size:13px">Language</div>
+  <select id="lang-select" style="margin-top:6px;width:100%;padding:8px;border-radius:6px;background:#111;color:#fff;border:none">
+    <option value="en">English</option>
+    <option value="hi">हिन्दी</option>
+  </select>
+  
+  <div class="theme-toggle-section">
+    <button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark/Light Mode">
+      <span id="theme-icon">🌙</span>
+    </button>
+    <span id="theme-label">Dark Mode</span>
+  </div>
+</div>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
